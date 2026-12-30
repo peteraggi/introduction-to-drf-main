@@ -2,7 +2,7 @@
 
 A hands-on, step-by-step guide to building REST APIs with Django and the Django REST Framework (DRF). It starts from an empty folder and ends with a working product API that has authentication, pagination, filtering and throttling.
 
-📖 **Read the guide:** https://<your-username>.github.io/<repo>/ *(replace with your GitHub Pages address once published)*
+📖 **Read the guide:** https://peteraggi.github.io/introduction-to-drf-main/
 
 ## What you will learn
 

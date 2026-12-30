@@ -144,3 +144,98 @@
 [data-md-color-scheme="slate"] {
   --md-accent-fg-color--dark: #6f8fd9;
 }
+
+/* GitHub link in the header */
+.md-header__button.github-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-left: 0.6rem;
+  padding: 0 0.4rem;
+  color: inherit;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.github-link__mark {
+  width: 1.9rem;
+  height: 1.9rem;
+}
+.github-link__text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+  font-size: 0.75rem;
+}
+.github-link__title {
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+.github-link__stats {
+  display: flex;
+  gap: 0.6rem;
+  opacity: 0.9;
+}
+.github-link__stat {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.2rem;
+}
+.github-link__stat svg {
+  width: 0.85rem;
+  height: 0.85rem;
+}
+.md-header__button.github-link:hover {
+  opacity: 0.8;
+}
+@media screen and (max-width: 900px) {
+  .github-link__text {
+    display: none;
+  }
+}
+
+/* Larger text for the Portfolio link and Buy me a coffee button */
+.md-header__button.support-link .support-label,
+.md-header__button.support-btn .support-label {
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+/* Small screens: keep the header compact and the controls tappable */
+.support-link__icon {
+  width: 1.1rem;
+  height: 1.1rem;
+  display: none;
+}
+@media screen and (max-width: 600px) {
+  .support-link__icon {
+    display: block;
+  }
+  .support-link .support-label {
+    display: none;
+  }
+  .md-header__button.support-link,
+  .md-header__button.support-btn {
+    min-height: 2.2rem;
+    margin-left: 0.2rem;
+    padding: 0 0.5rem;
+  }
+  .md-header__button.github-link {
+    margin-left: 0.2rem;
+  }
+  .github-link__mark {
+    width: 1.6rem;
+    height: 1.6rem;
+  }
+  .support-dialog {
+    max-width: 92vw;
+  }
+  .support-dialog__body {
+    padding: 1.2rem;
+  }
+  .support-number {
+    font-size: 1.3rem;
+  }
+  .back-to-top {
+    bottom: 1rem;
+  }
+}

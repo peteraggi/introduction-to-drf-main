@@ -1,4 +1,5 @@
 site_name: APIs With Django
+site_url: https://peteraggi.github.io/introduction-to-drf-main/
 nav:
   - Introduction: index.md
   - Setting Up a project: chapter2.md
@@ -38,6 +39,7 @@ extra_css:
 extra_javascript:
   - assets/support.js
   - assets/back-to-top.js
+  - assets/github-stats.js
 
 plugins:
   - glightbox
