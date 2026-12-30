@@ -1,0 +1,43 @@
+site_name: APIs With Django
+nav:
+  - Introduction: index.md
+  - Setting Up a project: chapter2.md
+  - Your first API Endpoint: chapter3.md
+  - Building a CRUD API: chapter4.md
+  - Class Based Views: chapter5.md
+  - Pagination, Filtering and Throttling: chapter6.md
+  - Authentication: chapter7.md
+  - API Integration: chapter8.md
+theme:
+  name: material
+  custom_dir: overrides
+  logo: assets/logo.svg
+  favicon: assets/favicon.svg
+  palette:
+    - scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+
+markdown_extensions:
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      use_pygments: true
+
+extra_css:
+  - assets/support.css
+  - assets/background.css
+extra_javascript:
+  - assets/support.js
+  - assets/back-to-top.js
+
+plugins:
+  - glightbox
