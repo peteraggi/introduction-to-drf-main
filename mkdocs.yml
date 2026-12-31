@@ -1,5 +1,7 @@
 site_name: APIs With Django
 site_url: https://peteraggi.github.io/introduction-to-drf-main/
+site_description: A hands-on, step-by-step guide to building REST APIs with Django and the Django REST Framework.
+site_author: Aggi Peter
 nav:
   - Introduction: index.md
   - Setting Up a project: chapter2.md
